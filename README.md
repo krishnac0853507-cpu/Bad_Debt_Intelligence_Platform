@@ -16,7 +16,7 @@ Raw Excel files → Bronze → Silver → Gold → ML scoring → Power BI and c
 | Silver | Duplicates removed, files joined, data cleaned | `02_silver_cleaning.py` |
 | Gold | 147 model features built in PySpark | `03_gold_features.py` |
 | Scoring | XGBoost model from my earlier project, with 20 bootstrap models; run logged in MLflow | `04_ml_scoring.py` |
-| Assistant | Retrieval (TF-IDF) plus an LLM (gpt-oss-120b) over column notes | `05_rag_assistant.py` |
+| Assistant | RAG (Retrieval-Augmented Generation): TF-IDF retrieval plus an LLM (gpt-oss-120b) over column notes | `05_rag_assistant.py` |
 | App | The assistant as a Streamlit app on Databricks Apps | `app.py` |
 
 Also built inside the tools: a Power BI dashboard, a Genie agent for questions in plain English, and a priority list of flagged customers.
@@ -40,4 +40,3 @@ Notebooks 01 to 04 run in order as one Databricks Job (bronze → silver → gol
 ## Data privacy
 
 Customer data and model files are kept in a private Databricks workspace, not in this repository. The app runs on Databricks Apps and needs a Databricks sign-in.
-
